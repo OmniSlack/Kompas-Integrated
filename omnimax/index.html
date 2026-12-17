@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OmniMax · Преглед на източник</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/ui.js"></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M20 3C19 7 3 2 4 14c.7 8 20 9 16-11ZM2 22l13-11"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10m-4.5-17.5 9 5"/></symbol>
+    <symbol id="flask" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7L4 19q-1 2 1 2h14q2 0 1-2l-6-9V3M7 15h10"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM13 3v6h6M9 13h6m-6 4h4"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5zM8 12l3 3 5-6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="icon-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></symbol>
+  </svg>
+  <header class="top">
+    <div class="wrap bar">
+      <div class="brand">
+        <svg viewBox="0 0 44 44" width="39" height="39" aria-hidden="true">
+          <circle cx="22" cy="22" r="18" fill="none" stroke="#0f3451" stroke-width="2"/>
+          <path d="M22 0v8m0 28v8M0 22h8m28 0h8" stroke="#0f3451" stroke-width="2"/>
+          <path d="M32.5 8 25 25 11.5 36 19 19Z" fill="#087e79"/><path d="m19 19 6 6-13.5 11Z" fill="#102f4a"/><circle cx="22" cy="22" r="2" fill="white"/>
+        </svg>
+        OmniMax <small>v4</small>
+      </div>
+      <span class="product">КОМПАС</span>
+      <div class="session" id="session"><span></span><b id="sessionText">Локална сесия</b></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="heading">
+      <h1>Преглед на източник</h1>
+      <div class="templates" role="group" aria-label="Зареди шаблон">
+        <button id="sample" type="button" aria-pressed="true"><svg class="icon"><use href="#file"/></svg>Пример</button>
+        <button id="pilot" type="button" aria-pressed="false"><svg class="icon"><use href="#flask"/></svg>Pilot A</button>
+      </div>
+    </div>
+    <div class="modes" role="group" aria-label="Режим на преглед">
+      <button type="button" data-branch="research" aria-pressed="true"><svg class="icon"><use href="#search"/></svg>Изследване</button>
+      <button type="button" data-branch="deep" aria-pressed="false"><svg class="icon"><use href="#layers"/></svg>В дълбочина</button>
+      <button type="button" data-branch="clock" aria-pressed="false"><svg class="icon"><use href="#clock"/></svg>Време</button>
+      <button type="button" data-branch="eco" aria-pressed="false"><svg class="icon"><use href="#leaf"/></svg>Хипотеза</button>
+      <button type="button" data-branch="build" aria-pressed="false"><svg class="icon"><use href="#cube"/></svg>Разработка</button>
+    </div>
+    <div class="desk">
+      <form class="card inputs" id="reviewForm" autocomplete="off">
+        <div class="intro">
+          <h2 id="formTitle">Твърдение и контекст</h2>
+          <p id="guide">Кои факти се виждат в източника и какво добавя тълкуването?</p>
+        </div>
+        <div class="pair sourceRow">
+          <label>Задача<input name="task" required maxlength="2000"></label>
+          <label>Файл от inbox<input name="source" required maxlength="2000" spellcheck="false"></label>
+        </div>
+        <label>Точен цитат<textarea name="quote" rows="2" maxlength="2000" required></textarea></label>
+        <div class="pair">
+          <label>Тълкуване<textarea name="inference" rows="2" maxlength="2000" required></textarea></label>
+          <label>Алтернатива<textarea name="alternative" rows="2" maxlength="2000" required></textarea></label>
+        </div>
+        <details id="conditions">
+          <summary><svg class="icon"><use href="#shield"/></svg>Условия и риск<span id="riskTag"></span></summary>
+          <div class="conditions">
+            <label>Очакван резултат<textarea name="expected" rows="2" maxlength="2000" required></textarea></label>
+            <div class="pair">
+              <label>Среда<textarea name="environment" rows="2" maxlength="2000" required></textarea></label>
+              <label>Обхват на въздействието<textarea name="impact" rows="2" maxlength="2000" required></textarea></label>
+              <label>Какво се проверява<textarea name="what" rows="2" maxlength="2000" required></textarea></label>
+              <label>Как се проверява<textarea name="how" rows="2" maxlength="2000" required></textarea></label>
+              <label>Очаквано поведение<textarea name="behavior" rows="2" maxlength="2000" required></textarea></label>
+              <label>Възможен ефект<textarea name="effect" rows="2" maxlength="2000" required></textarea></label>
+              <label>Риск<select name="risk"><option value="low">Нисък</option><option value="unknown">Неизвестен</option><option value="high">Висок</option></select></label>
+              <label class="tick"><input name="reversible" type="checkbox">Обратима стъпка</label>
+            </div>
+          </div>
+        </details>
+        <div class="checks">
+          <label class="tick"><input name="checked" type="checkbox" required>Разгледах алтернативата</label>
+          <label class="tick"><input name="ready" type="checkbox" required>Готов съм за преглед</label>
+        </div>
+        <div class="actions">
+          <button type="submit" class="primary" id="submit" disabled><span id="submitLabel">Провери</span><svg class="icon"><use href="#arrow"/></svg></button>
+          <button type="button" class="stop" id="stop"><svg class="icon"><use href="#icon-stop"/></svg>Спри</button>
+        </div>
+        <p id="hint" role="status"></p>
+      </form>
+      <aside class="card outcome" aria-label="Резултат от проверката">
+        <div class="banner">
+          <svg class="rose" viewBox="0 0 220 220" aria-hidden="true">
+            <g fill="none" stroke="currentColor">
+              <circle cx="110" cy="110" r="101"/><circle cx="110" cy="110" r="89" stroke-width="9" stroke-dasharray="1 6"/><circle cx="110" cy="110" r="74"/><circle cx="110" cy="110" r="46"/>
+              <path d="M110 0v220M0 110h220M38 38l144 144M38 182 182 38" stroke-dasharray="3 4"/>
+              <path d="m110 37 10 63 63 10-63 10-10 63-10-63-63-10 63-10Z"/>
+            </g>
+            <g transform="rotate(32 110 110)">
+              <path fill="#52d2bc" d="M110 25 128 110 110 100 92 110Z"/><path fill="#118d89" d="M110 25v75l18 10Z"/>
+              <path fill="#adcbd3" d="M110 195 92 110l18 10 18-10Z"/><path fill="#537e95" d="M110 195v-75l-18-10Z"/>
+              <circle cx="110" cy="110" r="7" fill="#11354a" stroke="#d7f4ed" stroke-width="2"/>
+            </g>
+          </svg>
+          <span class="overline">Резултат</span>
+          <h2 id="status" role="status" tabindex="-1">Очаква преглед</h2>
+          <span class="code" id="code">OMNIMAX · LOCAL</span>
+        </div>
+        <div class="output" id="output"></div>
+        <div class="boundary"><svg class="icon"><use href="#lock"/></svg>Само преглед · Действията са заключени</div>
+      </aside>
+    </div>
+  </main>
+  <noscript>За локалната проверка е нужен JavaScript.</noscript>
+</body>
+</html>

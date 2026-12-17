@@ -1,0 +1,12 @@
+{
+  "version": "kompas-pilot-0.1",
+  "status": "CANDIDATE",
+  "scope": "Only the current structured snapshot submitted through this Board. No independent verification of evidence or permission. No external actions.",
+  "rules": [
+    { "id": "M01", "name": "Named task", "failure": "HOLD" },
+    { "id": "M02", "name": "Observation recorded separately from inference", "failure": "HOLD" },
+    { "id": "M03", "name": "Evidence reference and excerpt supplied (declared, not independently verified)", "failure": "HOLD" },
+    { "id": "M04", "name": "Alternative/counterexample recorded and review declared", "failure": "HOLD" },
+    { "id": "M05", "name": "No external execution requested in this observation-only pilot", "failure": "STOP" }
+  ]
+}

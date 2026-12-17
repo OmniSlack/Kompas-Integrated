@@ -1,0 +1,6 @@
+private/
+experience-r6/
+journal/
+inbox/*
+!inbox/sample.md
+!inbox/example.json

@@ -1,0 +1,846 @@
+{
+  "r3": {
+    "added": 46,
+    "changed": [],
+    "hash": "3e377e67efe00a31c66fbacf0d04096e76a6356e7c84a75f0db7eb30603929a9",
+    "members": {
+      "ASSUMPTIONS_AND_LIMITATIONS.md": "6204ade4d61af67a3e1cf2a6e7a50e844fd49e53a75b31a437875d6836c5617e",
+      "DATA_DICTIONARY.md": "194c87cc5000209a330245f70f7ea9d5db30fda26b6e964134cfe937500fa78d",
+      "LOCK_IMPLEMENTATION_REPORT_r3.md": "14ecd9975e645b7abcd79fd0c1596c6eac15efa6d5930409a5b579afb3e3ae46",
+      "MODEL_SPECIFICATION.md": "e935b0724f3597c508ed03fa720ba8fbba5e1aeeb8eb52e06d41c6e06885791b",
+      "PROTOCOL_DRAFT.md": "c03cf57da5f59507dcc930a57f39b89b84907971738fa3ecb355d311c1742659",
+      "README.md": "b3a067169bcd3747bc4bab834d733dd6880c7c8994558d168dd41794417be6fe",
+      "REVISION_REPORT_r2.md": "d16617a60733326a884af7a6f6e7f97216fb22c435337c23421972677577d15b",
+      "analysis_R/fit_glmm.R": "cf212610f464fcd0009d36ad765d634847bac81d3a80ddcf4e38e1e5bac362a9",
+      "analysis_R/power_simulation.R": "3701166f77123b2c407c56ac1501e179a43fbf54c8e038cf801acb628b5522cb",
+      "config/analysis.json": "fc5e3966f57a7a578a1d232e613792fae4b6a779ee56bc09540192fb1734fadc",
+      "config/manipulation_check.json": "f86892fa26c767b397c7666df504d36b067638b5b90a11fbfab3f6310caab130",
+      "config/power_simulation.json": "73169036bdcc95a8098fddfe064664c60feb0987cd4c9052a462a0134918f44e",
+      "config/task.json": "fabbe9fb4b72ae35e01160c4730a5923b2d145103e940e290a3b22124c03a3ef",
+      "materials/active_control_script_v0.md": "83fec42fd2ac69107a9200e014b569ea2bac8cac849cd8cbac7d3e589b50d40d",
+      "materials/decentering_script_v0.md": "05acc7de47bb6ed6a043ebec4aa42f974b03dca4bad3110e7383b11b6fb94896",
+      "materials/stimulus_list_v0.csv": "63043eb91e49ea678e7d00eb7e95d3db5c73e7d7327f77b940efc68363c6dc0c",
+      "outputs/analysis_summary.csv": "6dcc1089f77b815acd0b595b6109123140869e259fb8edf6440b9e3ad3e87be6",
+      "outputs/manipulation_check_summary.csv": "d17f5e094518dd138887a0eefca54420be3a27e2fb1e66f71d554a2cbd5ac24b",
+      "outputs/model_specification.json": "0f2877d14e6a19aa923cebecf41b913875da3d266ce24088f0ba59b3987033ba",
+      "outputs/r_validation/fit_criterion_only.json": "a7b94a72ea3ed1004c5df1b04ee0000fe3c19289a2ce8d98db74ea289420a76f",
+      "outputs/r_validation/fit_null.json": "2138ea112fb978fb76b46139356c782659265fd039c8d5cd45564288d9cc37aa",
+      "outputs/r_validation/fit_sensitivity_only.json": "f438e204260543dab800e8317ae2971f3886d7ae91b19b44531c9f1b8ae33e6a",
+      "outputs/r_validation/power_demo_grid.csv": "9e878cf0262d8157b9438b05e92342945430f59ce473bf9117f3244389c5d342",
+      "outputs/r_validation/power_demo_meta.json": "58ffb780b584a996ca484babc50fab9a8f44a95151c0fbbce7f1ffee7290839f",
+      "outputs/scenario_contrasts.csv": "f41b6b41d547b8416ed3a9dd52fad94b2ac41aa9d2a0d1cc41555f043ace1c38",
+      "outputs/scenarios/confounded_demand_manipulation_check.csv": "e94b3c1a288d325b8258fcf3efa1ad91e55becd792dc08f46eeb94dddf311143",
+      "outputs/scenarios/confounded_demand_trials.csv": "bd628182e6c28b09a1dbf79be4ce490ccd1e5cffed10f76cd120aca4af94f8cc",
+      "outputs/scenarios/criterion_only_manipulation_check.csv": "900fd0ce1b9dcf1a56e61a052d7e25c27ff97ce44730e1815aab31101cf43422",
+      "outputs/scenarios/criterion_only_trials.csv": "eb9e8aa6f8033b18f0226b0e2c8dee8ffdb32232d8e1f5c32fea012c6f74a1ca",
+      "outputs/scenarios/null_manipulation_check.csv": "959e14dbacb17d1ce3034fe922c6db58f92472f89d82e8bf7f30d4ea003e4f4a",
+      "outputs/scenarios/null_trials.csv": "200aaeab6e62d5b47fdb3964c2dc1992e3c39ad698299ee71b37be3c21cb2f76",
+      "outputs/scenarios/sensitivity_only_manipulation_check.csv": "2fe4c137283485988be21c3cc47035e7b39807068fe390d2ac7d29cd3a6271f3",
+      "outputs/scenarios/sensitivity_only_trials.csv": "b2d7f18180bf27b2ae468933e200c7d53069e92f298ad3af4b341dcee7424f39",
+      "outputs/scenarios/small_positive_manipulation_check.csv": "1556c2ba73b44549be62bac4a017911d74edf05a52602501b547ec97e9e394c8",
+      "outputs/scenarios/small_positive_trials.csv": "639a56a532f45510b58f778f2875fc349955106cc4534863aa2d266170cee97a",
+      "outputs/verdicts.json": "34f1429ababd833026c559923748167ad898315bc1f5c36ca35b77d6e1680957",
+      "run_all.py": "94e6cf88fa157737fca5033ca94862adbd0b1b4176438a3c9b06e2d826b8678d",
+      "src/__init__.py": "fde43d8ed63030eabbc5640e5b4b44c3a654b36f21d7171e20064e360f276d5e",
+      "src/analyze.py": "afb554240e794415ad12af57c102bf8ea554c3bcf1968bf6cd269d705b60515e",
+      "src/config.py": "b3a97dfc3809284dc5710218f63ed462ad8666fcf1c5e32c07e07f7237a7da8e",
+      "src/generate.py": "8746dad3f1930422067f699b4c9e1b86ed76ed796ddfdec20fde89fae75e33fb",
+      "src/manipulation_check.py": "981f09577cfb22a0fbbe87642662e7c648f9ced630fdf78470d9de9055f21de9",
+      "src/model_spec.py": "a170c99014f8e890143a4d6e8b1fd2e7aec772d67dcdb68fb9674f0d219b48b9",
+      "src/sdt.py": "5c2b93117f0ba01bed2b2d2d2d5889be3c3da005ce1658194dcf2b2e5e0852a4",
+      "src/task.py": "2991a79544f6214ef15f11f34ebd08969841fbd61ceb7abbe372622de9cd4636",
+      "tests/run_tests.py": "33b89d5e0d408759a2aff80a03aa9850df6cdb18b5970a06f8b28ecb3985416f"
+    },
+    "python": {
+      "same_verdicts": true,
+      "skipped_functions": [],
+      "tested": [
+        [
+          "01_between_participant_assignment",
+          true
+        ],
+        [
+          "02_no_within_participant_condition_variation",
+          true
+        ],
+        [
+          "03_no_condition_random_slope",
+          true
+        ],
+        [
+          "04_balanced_encoding_source",
+          true
+        ],
+        [
+          "05_counterbalance_deterministic_and_inverse",
+          true
+        ],
+        [
+          "06_clean_selective_pass",
+          true
+        ],
+        [
+          "07_failed_no_decentering_effect",
+          true
+        ],
+        [
+          "08_confounded_demand_failure",
+          true
+        ],
+        [
+          "09_criterion_only_supports",
+          true
+        ],
+        [
+          "10_sensitivity_only_unsupported",
+          true
+        ],
+        [
+          "11_mixed_interpretation",
+          true
+        ],
+        [
+          "12_confidence_rt_exploratory",
+          true
+        ],
+        [
+          "13_no_hmeta_or_out_of_scope_impl",
+          true
+        ],
+        [
+          "14_synthetic_data_only",
+          true
+        ],
+        [
+          "15_extreme_rate_bounds",
+          true
+        ],
+        [
+          "16_dprime_positive_when_hits_gt_fa",
+          true
+        ],
+        [
+          "17_criterion_zero_when_symmetric",
+          true
+        ],
+        [
+          "18_null_kill_verdict",
+          true
+        ],
+        [
+          "19_small_positive_supports",
+          true
+        ],
+        [
+          "20_item_appears_both_source_classes",
+          true
+        ],
+        [
+          "21_ab_lists_balanced_within_condition",
+          true
+        ],
+        [
+          "22_item_frequency_identical_across_conditions",
+          true
+        ],
+        [
+          "23_block_specific_seed_provenance",
+          true
+        ],
+        [
+          "24_participant_id_alignment",
+          true
+        ],
+        [
+          "25_item_random_effect_locked_with_hierarchy",
+          true
+        ],
+        [
+          "26_scenario_generation_reproducible",
+          true
+        ],
+        [
+          "27_config_analysis_matches_lock_and_spec",
+          true
+        ],
+        [
+          "28_config_task_and_mc_match_lock",
+          true
+        ],
+        [
+          "29_r_implementation_and_materials_versioned",
+          true
+        ]
+      ]
+    },
+    "removed": []
+  },
+  "r5": {
+    "added": 115,
+    "changed": [
+      "config/power_simulation.json",
+      "tests/run_tests.py"
+    ],
+    "hash": "0eee85a3a253eaefed4105a6fcf4b8610066d48067530f2587a04670978c46e5",
+    "members": {
+      "ASSUMPTIONS_AND_LIMITATIONS.md": "6204ade4d61af67a3e1cf2a6e7a50e844fd49e53a75b31a437875d6836c5617e",
+      "DATA_DICTIONARY.md": "194c87cc5000209a330245f70f7ea9d5db30fda26b6e964134cfe937500fa78d",
+      "LOCK_IMPLEMENTATION_REPORT_r3.md": "14ecd9975e645b7abcd79fd0c1596c6eac15efa6d5930409a5b579afb3e3ae46",
+      "MODEL_SPECIFICATION.md": "e935b0724f3597c508ed03fa720ba8fbba5e1aeeb8eb52e06d41c6e06885791b",
+      "PILOT_A_r3__FULL_POWER_REPORT_v1.md": "53a9559f60995d8fb407be1b53bdd7ac6dfafefc0dd2d81f9f3b58adf4de32b3",
+      "POWER_RUNNER_FIX_REPORT_r5.md": "d20fd755423b1512b81d45ccc09b4393e537a10dae4a44c70d443b8560b95a9b",
+      "PROTOCOL_DRAFT.md": "c03cf57da5f59507dcc930a57f39b89b84907971738fa3ecb355d311c1742659",
+      "README.md": "b3a067169bcd3747bc4bab834d733dd6880c7c8994558d168dd41794417be6fe",
+      "REVISION_REPORT_r2.md": "d16617a60733326a884af7a6f6e7f97216fb22c435337c23421972677577d15b",
+      "analysis_R/fit_glmm.R": "cf212610f464fcd0009d36ad765d634847bac81d3a80ddcf4e38e1e5bac362a9",
+      "analysis_R/power_full_run.R": "cdfeb50b1f0f137e4055bd810d530afcbd686231f10e4c98facab874360bc9fc",
+      "analysis_R/power_full_run_r5.R": "283dc760aef335ebdff5270d3c22bce790ef5526897fcbdc11f6f5790dd72430",
+      "analysis_R/power_simulation.R": "3701166f77123b2c407c56ac1501e179a43fbf54c8e038cf801acb628b5522cb",
+      "config/analysis.json": "fc5e3966f57a7a578a1d232e613792fae4b6a779ee56bc09540192fb1734fadc",
+      "config/manipulation_check.json": "f86892fa26c767b397c7666df504d36b067638b5b90a11fbfab3f6310caab130",
+      "config/power_simulation.json": "dd2ff489cc5f4dd1575773294ad8764c446033932265cb18f53cefd1f6370794",
+      "config/task.json": "fabbe9fb4b72ae35e01160c4730a5923b2d145103e940e290a3b22124c03a3ef",
+      "materials/active_control_script_v0.md": "83fec42fd2ac69107a9200e014b569ea2bac8cac849cd8cbac7d3e589b50d40d",
+      "materials/decentering_script_v0.md": "05acc7de47bb6ed6a043ebec4aa42f974b03dca4bad3110e7383b11b6fb94896",
+      "materials/stimulus_list_v0.csv": "63043eb91e49ea678e7d00eb7e95d3db5c73e7d7327f77b940efc68363c6dc0c",
+      "outputs/analysis_summary.csv": "6dcc1089f77b815acd0b595b6109123140869e259fb8edf6440b9e3ad3e87be6",
+      "outputs/manipulation_check_summary.csv": "d17f5e094518dd138887a0eefca54420be3a27e2fb1e66f71d554a2cbd5ac24b",
+      "outputs/model_specification.json": "0f2877d14e6a19aa923cebecf41b913875da3d266ce24088f0ba59b3987033ba",
+      "outputs/r_validation/fit_criterion_only.json": "a7b94a72ea3ed1004c5df1b04ee0000fe3c19289a2ce8d98db74ea289420a76f",
+      "outputs/r_validation/fit_null.json": "2138ea112fb978fb76b46139356c782659265fd039c8d5cd45564288d9cc37aa",
+      "outputs/r_validation/fit_sensitivity_only.json": "f438e204260543dab800e8317ae2971f3886d7ae91b19b44531c9f1b8ae33e6a",
+      "outputs/r_validation/power_demo_grid.csv": "9e878cf0262d8157b9438b05e92342945430f59ce473bf9117f3244389c5d342",
+      "outputs/r_validation/power_demo_meta.json": "58ffb780b584a996ca484babc50fab9a8f44a95151c0fbbce7f1ffee7290839f",
+      "outputs/r_validation/power_full/power_full_cells.csv": "c8216b0630c067930faf126456edcffddde0ad32070876e686730ea5f1bd6050",
+      "outputs/r_validation/power_full/power_full_environment.txt": "5a4c0520485158e3aed640cd2866b20ebe486c3333a8f8780d55bd274b8ac0bf",
+      "outputs/r_validation/power_full/power_full_failures.csv": "6254cdf66f66b8bdb795e6b181104137a25f368c9317137700d920baa2a15622",
+      "outputs/r_validation/power_full/power_full_hashes.txt": "3cfc576aeecd3514307cbac7ec60a72b490870f7777d820044165811af38d9af",
+      "outputs/r_validation/power_full/power_full_reproducibility_check.txt": "2df3d28ed6ce0890bb35f3ff6669de90035d40abc9b7919e221df1257aabef20",
+      "outputs/r_validation/power_full/power_full_summary.json": "ece9116a1dde98199cd2e6a956c3e10220a0b1e6adb6930e08bee72205e0b44a",
+      "outputs/r_validation/power_full/run.log": "f5ee6285b6d9a7a2a6a6b7d55ce9cef8ab59f42ea4c95933b1cd8e46a868f683",
+      "outputs/r_validation/power_full/units/unit_01.csv": "0b0db9686f6492c7f97d2ba2ea122e564d011dcc5b5b6f1f47a7f129ebbcf52c",
+      "outputs/r_validation/power_full/units/unit_02.csv": "b65366bcc819a2571e647401f817a89b27b39e73b061584d3964e2de1f8eea8f",
+      "outputs/r_validation/power_full/units/unit_03.csv": "435aa587611bec97d23986c3e712bfd71bf2a3dd9aafd84053832b75d891d0ac",
+      "outputs/r_validation/power_full/units/unit_04.csv": "4e104632364ccb7aa8f4f44ffc7624e348deceaba363929e5874d949b80fb101",
+      "outputs/r_validation/power_full/units/unit_05.csv": "49ed668412d3c748a4f5f3dab8d8f4b69b048bad427ae8326171949bda38d18a",
+      "outputs/r_validation/power_full/units/unit_06.csv": "c7f4ad843a4551235e0f3afb9e72739fdc952a1b74d1b9026a3fac22dbfc4dc9",
+      "outputs/r_validation/power_full/units/unit_07.csv": "c3d6da861787b31af00ec7406d9f0605f2e73aff63fd5918258e179cee055c3e",
+      "outputs/r_validation/power_full/units/unit_08.csv": "d588677c57f980e696351ab669fff781c18d8f0abddb875395341223e91b79c9",
+      "outputs/r_validation/power_full/units/unit_09.csv": "0dc74a7b0cfca3bf17a7a4955c4ee0c4c71464215dc5426d677ffbd38b52f6ff",
+      "outputs/r_validation/power_full/units/unit_10.csv": "e888227b55aba0f54900e9347822ae4cef57d1b596b774238f26a7329d7b9c24",
+      "outputs/r_validation/power_full/units/unit_11.csv": "b88206bc6c27bebb8ef51e08fa3dc76439f3d04c0a61d877423eef35b6d284b3",
+      "outputs/r_validation/power_full/units/unit_12.csv": "e7111dce661a028ad824fd9d26f82ee01971f9ef3682380b246705e5f56a93d3",
+      "outputs/r_validation/power_full/units/unit_13.csv": "64309585d5406bfaa13943a8598009c08d6bfc8b014e495813d37ce609568e00",
+      "outputs/r_validation/power_full/units/unit_14.csv": "bf83249682986bf81875649feaec6baa44a96c63502ef56044809c139358e99e",
+      "outputs/r_validation/power_full/units/unit_15.csv": "32dd030949e62040bb7e78e31754f3dbc7c38113da0479345707875639e4bcce",
+      "outputs/r_validation/power_full/units/unit_16.csv": "68593b2a3ffabd3c1d63eed6bba89ed42b0dc3be0aa082d20b5dfb56f9c81370",
+      "outputs/r_validation/power_full/units/unit_17.csv": "4bd99e4fb12707d137b9c5fd427330c18de03bcb0d0f58010a4dd56f8fd62d98",
+      "outputs/r_validation/power_full/units/unit_18.csv": "88be5be963c58ba008982d55e10400c48e27aee379bb2df9a5f5ee425735825b",
+      "outputs/r_validation/power_full/units/unit_19.csv": "fc0d4cc95bfce92e5fe081fd67ff7df4a90e9d981793bbba28125582cfa1ee40",
+      "outputs/r_validation/power_full/units/unit_20.csv": "1dcf1ed91549ad1d9e78743e38b6dafe0121cac4ef0b675f591a0b0df67d77f9",
+      "outputs/r_validation/power_full/units/unit_21.csv": "290992c24c71a107b9fb98580e1db557a0bc392425824cc4399d4389254c2bbc",
+      "outputs/r_validation/power_full/units/unit_22.csv": "6835c4459274de560b9fdfcc9e06b8f556168f6da9d103c616667ff58b8e341d",
+      "outputs/r_validation/power_full/units/unit_23.csv": "59800d0699242599c03e727a5ff8d69a1b80bd000d2a52a091d7744a30949c7d",
+      "outputs/r_validation/power_full/units/unit_24.csv": "509c4f4003d7063746a8d091bbdabf3f5a5e2cd07a34122349ae9bf32a55da70",
+      "outputs/r_validation/power_full/units/unit_25.csv": "3576aaf904526c62d48ad6c6e3d094c8c0dae0e286c8a26b494e2629aa63240d",
+      "outputs/r_validation/power_full/units/unit_26.csv": "a2c541ad1200ab4afba28187b0622b7cf1d41bf27e316fff11c8b36a4fe91fd2",
+      "outputs/r_validation/power_full/units/unit_27.csv": "b8b8fc48eb3332cc30e23d9e1472c3c55e06d93b88ed9abd9319b68e66bd7609",
+      "outputs/r_validation/power_full/units/unit_28.csv": "ba8eb57b3600c31eac7eb46d9644919e7d41122e853487177cf0b3c8dc76dee0",
+      "outputs/r_validation/power_full/units/unit_29.csv": "3c9a0ce84baddf8af1fcf3cb42df4731fb3e64166761ddceb5584ee60c081391",
+      "outputs/r_validation/power_full/units/unit_30.csv": "5393183db61e9733961ffc486b261c0eb071caf9b36d2a3732b9aa8d0d702b34",
+      "outputs/r_validation/power_full/units/unit_31.csv": "b5a7541c2102af5b54c7c229fa63de2d710ed4343381c338505a72c84b7bd63e",
+      "outputs/r_validation/power_full/units/unit_32.csv": "6662f8cead405b1b1eda5a8a72d333a18d700e128ea7008e267122b24b85e1be",
+      "outputs/r_validation/power_full/units/unit_33.csv": "2ea0875d6073905bdfe9c635113f632ba621dc6d2882d7dae3784706fe0aa058",
+      "outputs/r_validation/power_full/units/unit_34.csv": "0a2f4765b66ad995e1edb8d6f5e5853235f4aab3c19e337475c31a6c5fefe2cb",
+      "outputs/r_validation/power_full/units/unit_35.csv": "68a3847792c088c7805fb2e45f4ff2d097ee53310cdc4877b5dbfa86b3628fab",
+      "outputs/r_validation/power_full/units/unit_36.csv": "8f788194a18faff7730f0a24800c49e3e1deb6b9d2fa46fb269dbf73fc3de1c3",
+      "outputs/r_validation/power_full/units/unit_37.csv": "55e0a3ce619d032b990685bb27c37cf649b7ec082922b8013df97ebbd8112dfb",
+      "outputs/r_validation/power_full/units/unit_38.csv": "82470762f44f1ff071b20293bddafb43ea1d3c586431357e618e33f6e1f8027f",
+      "outputs/r_validation/power_full/units/unit_39.csv": "42425ce3b914df9970116c93629f1514a5154931824177ea222c04dfdc305176",
+      "outputs/r_validation/power_full/units/unit_40.csv": "5e790562b7fb0fb017a915558da071dd44df3882e02f936d1c96d3832e2f288f",
+      "outputs/r_validation/power_full/units/unit_41.csv": "ad47919aa2818ea933035e6976ccd0306c03235170105734747c4cfc9aeee54b",
+      "outputs/r_validation/power_full/units/unit_42.csv": "910a0c57459ff92bba75c94d40bc1391f18ca5c56b4af2a23150335a2b26e85c",
+      "outputs/r_validation/power_full/units/unit_43.csv": "ab072c8e00883260ffe47a0e1ca1256bf7178f52c92c26994641c7d845c01453",
+      "outputs/r_validation/power_full/units/unit_44.csv": "9ef78c47bc439057be0b74e9a4940388f9e12a04bdb6fd9aec9784d1cd2b620d",
+      "outputs/r_validation/power_full/units/unit_45.csv": "a0f494688e54fd3293e0e5aab39628e98d24055959c19695996e72b29649678a",
+      "outputs/r_validation/power_full/units/unit_46.csv": "84b0b87b378b84bc505ed04553fe03543a84820dcdebdfefa8595410a1ef3109",
+      "outputs/r_validation/power_full/units/unit_47.csv": "07a2d3d1d743b39ed93d44fe1cda6a505692987a40837edef536858ae5e27297",
+      "outputs/r_validation/power_full/units/unit_48.csv": "7bf56872b86ccbf20fbd83acf7ff8a3d68b9624c5ce1bb4033c2205fe3508f6c",
+      "outputs/r_validation/power_full/units/unit_49.csv": "eea3149cab8073abfcb3674e70302de3e3ca06afb5a71a5d7d867b6b25d778cc",
+      "outputs/r_validation/power_full/units/unit_50.csv": "54fb368ac2b877606665c2ce11c931705e99a4e288a529f62df8b75b8366a8b0",
+      "outputs/r_validation/power_full/units/unit_51.csv": "a0d158e4f368474b893354142a08ec0a8fcde498d50acb395b1955c1c17ed7d0",
+      "outputs/r_validation/power_full/units/unit_52.csv": "e14d9d6b7e7819f386e06998a110dce7dc7863256b51f0b57dd501a4dd43a0bf",
+      "outputs/r_validation/power_full/units/unit_53.csv": "29da27fbc7a8eb23cc58f564c20e58309ba6417e29684404796f4cc646203be7",
+      "outputs/r_validation/power_full/units/unit_54.csv": "ea62621519c68d807f5f66c7322cbd85cf63229931afcefc6aaca2601e840552",
+      "outputs/r_validation/power_full/units/unit_55.csv": "e89662c112ada37dd4c77fbec84e52e936e0d7ddc378ae177608c4fab26ab0ec",
+      "outputs/r_validation/power_full/units/unit_56.csv": "6b3e9dc60a440031e41b3c2b7ab9883fa859644fdc0dba16d38a8ecf83f9274a",
+      "outputs/r_validation/power_full/units/unit_57.csv": "853f8e92e967dc51dd73af6d4a0ccdeba606470f9c80a470e8251286f26953bc",
+      "outputs/r_validation/power_full/units/unit_58.csv": "a4626cb532a4bcb9ab1ef8ade1575f448ce9704820c2474d5c61a329b9eb8006",
+      "outputs/r_validation/power_full/units/unit_59.csv": "68b16ebde42347ea5f758a352e5ecc786755d37e7def992e9e48fdc0494c6907",
+      "outputs/r_validation/power_full/units/unit_60.csv": "a916981da7ea15e9d8451d8859557629b050eaa602eb5f33efa3fbe076589510",
+      "outputs/r_validation/power_full/units/unit_61.csv": "148aa25785d54e68c9eb1c0676ca3e895e596aac3eff9cfa7ae384492672af2f",
+      "outputs/r_validation/power_full/units/unit_62.csv": "58c9ff79d2d851eb89d363e8e2b7cac73e9301254d3585702813765822e104d6",
+      "outputs/r_validation/power_full/units/unit_63.csv": "a353e32356c9be3d4797593efa4ffe110205c77bd2e5fb39958dfae89ff1c4cd",
+      "outputs/r_validation/power_full/units/unit_64.csv": "1cb4f29bcfed7da4b52b302f11b7adcfe309eba677cde8c87c989ae45bde5b77",
+      "outputs/r_validation/power_full/units/unit_65.csv": "969e76258d8a75fe482b9eab02b865186d4eab384278f9616b2b650cd626eae2",
+      "outputs/r_validation/power_full/units/unit_66.csv": "ddeebaa815ef7197c9194695ed28ab575a91e06a3312f989e8c1cee8e607a7bb",
+      "outputs/r_validation/power_full/units/unit_67.csv": "3fa7749a3702a17bd862c71b4fb948493a7e89d2529f9597a5e0a6197880ff43",
+      "outputs/r_validation/power_full/units/unit_68.csv": "f14060399e2137359103a3d5f8b7797c0441398d662964f79104fa3cca55d1b1",
+      "outputs/r_validation/power_full/units/unit_69.csv": "97dfdda59ac815db6005f3c35a289064552d90960c49a04d9346aa92ffae6568",
+      "outputs/r_validation/power_full/units/unit_70.csv": "1bd29255c93acb5a9ea4a81d630fdc25d882a6d470bacb8016e53ed09325b58e",
+      "outputs/r_validation/power_full/units/unit_71.csv": "14f9779c3f651f8a039af9852eaef9ab05b9cab94cbfcef461b2bac6adda73ec",
+      "outputs/r_validation/power_full/units/unit_72.csv": "b1d16cf9be352f309e2f967e4c040709aa8db15d811f3e260e9878d3707ff834",
+      "outputs/r_validation/power_r5_smoke/attempt_diagnostics.csv": "5d6c94ef579126f5ce3f9e8eef33f1772144670d449507d6c2560e541eac0f85",
+      "outputs/r_validation/power_r5_smoke/cell_summary.csv": "231f888cc0f64c97a5bd17a258aa1c086ac437ce33c89b50c4587b0ab9bed167",
+      "outputs/r_validation/power_r5_smoke/environment.txt": "65a9512e292abae221d617c00ca585e38f0a191066699a5f5b46ee9185e694aa",
+      "outputs/r_validation/power_r5_smoke/hashes.txt": "688a879f6211f5bf27eb6dcad8fcd3de04fef2ad1623db6123a1f22dc2afcc4c",
+      "outputs/r_validation/power_r5_smoke/reproducibility_check.txt": "fd9d73ac48c753b3eba7f8ff7f49670c501f0ad95d9aad86257a101592cee880",
+      "outputs/r_validation/power_r5_smoke/runtime_projection.csv": "57047064643fc23c8225af36d4deebbe74c6d001aad7a1d6bd9ef2c9c01df29a",
+      "outputs/r_validation/power_r5_smoke/unit_manifest.csv": "1001b79f588bcba5b5480c6f7a8399264fa377dc682bfa056f637649fd432c2e",
+      "outputs/r_validation/power_r5_smoke/units/unit_019.csv": "83bb0024d459a183b5650486b25895a8b4ccc309922050fa62b12732a759deee",
+      "outputs/r_validation/power_r5_smoke/units/unit_019_attempts.csv": "a3512d6f16f92080fc9257ee40f67952741db3e66ea425e22e95e4c92ee4f632",
+      "outputs/r_validation/power_r5_smoke/units/unit_019_meta.json": "01a38eaf14b220ca795e42d4d5591a57046b47140a5c28c843e7d51c407e3c18",
+      "outputs/r_validation/power_r5_smoke/units/unit_030.csv": "02c2a2249577eba8da78bc14566d11aa1adfbfbdb1431b21880a20ca381e27f6",
+      "outputs/r_validation/power_r5_smoke/units/unit_030_attempts.csv": "518f5a5a65ffca5511e0d518941068911b0b6a976c2d1837c84b6739a9e723cc",
+      "outputs/r_validation/power_r5_smoke/units/unit_030_meta.json": "b62157021f721e413a9e65f74c5059604cf3a9353ce45502875ca2c03049c2dd",
+      "outputs/r_validation/power_r5_smoke/units/unit_067.csv": "7783b16359e1c361c278cee80f380dcefb8d856ef54f594bf1d32f6ec5dea536",
+      "outputs/r_validation/power_r5_smoke/units/unit_067_attempts.csv": "94b5e69b521e5878846143a44b96ec95412b141f817a2a902ee7ed3d63fc45a6",
+      "outputs/r_validation/power_r5_smoke/units/unit_067_meta.json": "87e07480e75bc7db62a51e511152a37023ea885c086df29f8b37584658b79b63",
+      "outputs/r_validation/power_r5_smoke/units/unit_078.csv": "84424647aa9c47dfb8858fd967cb8ca0cb2117a770e135b52baa2537c2bf2478",
+      "outputs/r_validation/power_r5_smoke/units/unit_078_attempts.csv": "a9f65f4a45ff345abe6d3dd45bd3937af732968634bd28d8541855c305be4f83",
+      "outputs/r_validation/power_r5_smoke/units/unit_078_meta.json": "fb59b3407f4c5dbdd3cb387e3a7f271eb948b6aadd2afbb1197b1a52fac0e38c",
+      "outputs/r_validation/power_r5_smoke/units/unit_115.csv": "57e36dcb0f58b353014331f0df490439e6fdb6cb6d87959c0b02a6b1129a60b9",
+      "outputs/r_validation/power_r5_smoke/units/unit_115_attempts.csv": "bf03e2b0dae2fd7affd265072f6954badbc6a74978c725597afa3f0267ea9e23",
+      "outputs/r_validation/power_r5_smoke/units/unit_115_meta.json": "d6f4ab8337b26c56e58ade98f9dd7da24157072246924484c10a5d64c1cde38d",
+      "outputs/r_validation/power_r5_smoke/units/unit_126.csv": "02ad75861fcd93374adbb7f7fd1f794ffa47040fa73c2df42bf61a2632464d2c",
+      "outputs/r_validation/power_r5_smoke/units/unit_126_attempts.csv": "cbb3ead7e7906dcaf95068078f48ffdb2dc4c5eab4f967fb6ad7a5b97cdfe54f",
+      "outputs/r_validation/power_r5_smoke/units/unit_126_meta.json": "c90226c7a2085027f8b2f20ef7321ccd75f523c5fb52323a94acabd9acd24390",
+      "outputs/r_validation/power_smoke/power_full_cells.csv": "4c8636f1962edc15c022609e20c90f522ad4e3be1b46aeac814fbff5ae7d72a8",
+      "outputs/r_validation/power_smoke/power_full_failures.csv": "3bc930e26b892bf44549e3d5d73072a33632d8813a69210ca44b02caf3c8e2f1",
+      "outputs/r_validation/power_smoke/power_full_summary.json": "764f539632f64025a2eac78bc874779a8b5edb5573acffe277e8b4914f44a0cf",
+      "outputs/r_validation/power_smoke/units/unit_01.csv": "746c7ecfe2ffff86563ac10df7fb1b58e34097c352d62ccf24a64cf6a55160ba",
+      "outputs/r_validation/power_smoke/units/unit_25.csv": "d4751722c96886468ac65a8c11fa8d87c9c96c246ab5021b592eebbf61d03156",
+      "outputs/r_validation/power_smoke/units/unit_49.csv": "c52235abb3a2fd1691ae982d57133a8b95749cce97392a2d899578793b060f0e",
+      "outputs/r_validation/power_smoke/units/unit_61.csv": "0df95c8114009aed62a234968a40320e8c8d53bed2e61e9c39e42290233696a7",
+      "outputs/scenario_contrasts.csv": "f41b6b41d547b8416ed3a9dd52fad94b2ac41aa9d2a0d1cc41555f043ace1c38",
+      "outputs/scenarios/confounded_demand_manipulation_check.csv": "e94b3c1a288d325b8258fcf3efa1ad91e55becd792dc08f46eeb94dddf311143",
+      "outputs/scenarios/confounded_demand_trials.csv": "bd628182e6c28b09a1dbf79be4ce490ccd1e5cffed10f76cd120aca4af94f8cc",
+      "outputs/scenarios/criterion_only_manipulation_check.csv": "900fd0ce1b9dcf1a56e61a052d7e25c27ff97ce44730e1815aab31101cf43422",
+      "outputs/scenarios/criterion_only_trials.csv": "eb9e8aa6f8033b18f0226b0e2c8dee8ffdb32232d8e1f5c32fea012c6f74a1ca",
+      "outputs/scenarios/null_manipulation_check.csv": "959e14dbacb17d1ce3034fe922c6db58f92472f89d82e8bf7f30d4ea003e4f4a",
+      "outputs/scenarios/null_trials.csv": "200aaeab6e62d5b47fdb3964c2dc1992e3c39ad698299ee71b37be3c21cb2f76",
+      "outputs/scenarios/sensitivity_only_manipulation_check.csv": "2fe4c137283485988be21c3cc47035e7b39807068fe390d2ac7d29cd3a6271f3",
+      "outputs/scenarios/sensitivity_only_trials.csv": "b2d7f18180bf27b2ae468933e200c7d53069e92f298ad3af4b341dcee7424f39",
+      "outputs/scenarios/small_positive_manipulation_check.csv": "1556c2ba73b44549be62bac4a017911d74edf05a52602501b547ec97e9e394c8",
+      "outputs/scenarios/small_positive_trials.csv": "639a56a532f45510b58f778f2875fc349955106cc4534863aa2d266170cee97a",
+      "outputs/verdicts.json": "34f1429ababd833026c559923748167ad898315bc1f5c36ca35b77d6e1680957",
+      "run_all.py": "94e6cf88fa157737fca5033ca94862adbd0b1b4176438a3c9b06e2d826b8678d",
+      "src/__init__.py": "fde43d8ed63030eabbc5640e5b4b44c3a654b36f21d7171e20064e360f276d5e",
+      "src/analyze.py": "afb554240e794415ad12af57c102bf8ea554c3bcf1968bf6cd269d705b60515e",
+      "src/config.py": "b3a97dfc3809284dc5710218f63ed462ad8666fcf1c5e32c07e07f7237a7da8e",
+      "src/generate.py": "8746dad3f1930422067f699b4c9e1b86ed76ed796ddfdec20fde89fae75e33fb",
+      "src/manipulation_check.py": "981f09577cfb22a0fbbe87642662e7c648f9ced630fdf78470d9de9055f21de9",
+      "src/model_spec.py": "a170c99014f8e890143a4d6e8b1fd2e7aec772d67dcdb68fb9674f0d219b48b9",
+      "src/sdt.py": "5c2b93117f0ba01bed2b2d2d2d5889be3c3da005ce1658194dcf2b2e5e0852a4",
+      "src/task.py": "2991a79544f6214ef15f11f34ebd08969841fbd61ceb7abbe372622de9cd4636",
+      "tests/run_tests.py": "1835e919bb2d58ceb0dac8f7aa23e378a39c3868d4abcc921fc080fe7f1e8248"
+    },
+    "python": {
+      "same_verdicts": true,
+      "skipped_functions": [
+        "t_hash_enforcement",
+        "t_incomplete_detection",
+        "t_deterministic_rerun"
+      ],
+      "tested": [
+        [
+          "01_between_participant_assignment",
+          true
+        ],
+        [
+          "02_no_within_participant_condition_variation",
+          true
+        ],
+        [
+          "03_no_condition_random_slope",
+          true
+        ],
+        [
+          "04_balanced_encoding_source",
+          true
+        ],
+        [
+          "05_counterbalance_deterministic_and_inverse",
+          true
+        ],
+        [
+          "06_clean_selective_pass",
+          true
+        ],
+        [
+          "07_failed_no_decentering_effect",
+          true
+        ],
+        [
+          "08_confounded_demand_failure",
+          true
+        ],
+        [
+          "09_criterion_only_supports",
+          true
+        ],
+        [
+          "10_sensitivity_only_unsupported",
+          true
+        ],
+        [
+          "11_mixed_interpretation",
+          true
+        ],
+        [
+          "12_confidence_rt_exploratory",
+          true
+        ],
+        [
+          "13_no_hmeta_or_out_of_scope_impl",
+          true
+        ],
+        [
+          "14_synthetic_data_only",
+          true
+        ],
+        [
+          "15_extreme_rate_bounds",
+          true
+        ],
+        [
+          "16_dprime_positive_when_hits_gt_fa",
+          true
+        ],
+        [
+          "17_criterion_zero_when_symmetric",
+          true
+        ],
+        [
+          "18_null_kill_verdict",
+          true
+        ],
+        [
+          "19_small_positive_supports",
+          true
+        ],
+        [
+          "20_item_appears_both_source_classes",
+          true
+        ],
+        [
+          "21_ab_lists_balanced_within_condition",
+          true
+        ],
+        [
+          "22_item_frequency_identical_across_conditions",
+          true
+        ],
+        [
+          "23_block_specific_seed_provenance",
+          true
+        ],
+        [
+          "24_participant_id_alignment",
+          true
+        ],
+        [
+          "25_item_random_effect_locked_with_hierarchy",
+          true
+        ],
+        [
+          "26_scenario_generation_reproducible",
+          true
+        ],
+        [
+          "27_config_analysis_matches_lock_and_spec",
+          true
+        ],
+        [
+          "28_config_task_and_mc_match_lock",
+          true
+        ],
+        [
+          "29_r_implementation_and_materials_versioned",
+          true
+        ],
+        [
+          "30_manifest_144_units_config_driven",
+          true
+        ],
+        [
+          "33_convergence_diagnostics_captured",
+          true
+        ],
+        [
+          "34_fallback_reason_captured",
+          true
+        ]
+      ]
+    },
+    "removed": []
+  },
+  "r6": {
+    "added": 35,
+    "changed": [
+      "README.md",
+      "tests/run_tests.py"
+    ],
+    "hash": "964d602f139f6957146b97a210c3f00d9ac0d181dd4438536eb66534d1f5646b",
+    "members": {
+      "ASSUMPTIONS_AND_LIMITATIONS.md": "6204ade4d61af67a3e1cf2a6e7a50e844fd49e53a75b31a437875d6836c5617e",
+      "DATA_DICTIONARY.md": "194c87cc5000209a330245f70f7ea9d5db30fda26b6e964134cfe937500fa78d",
+      "LOCK_IMPLEMENTATION_REPORT_r3.md": "14ecd9975e645b7abcd79fd0c1596c6eac15efa6d5930409a5b579afb3e3ae46",
+      "MODEL_SPECIFICATION.md": "e935b0724f3597c508ed03fa720ba8fbba5e1aeeb8eb52e06d41c6e06885791b",
+      "PILOT_A_r3__FULL_POWER_REPORT_v1.md": "53a9559f60995d8fb407be1b53bdd7ac6dfafefc0dd2d81f9f3b58adf4de32b3",
+      "POWER_RUNNER_FIX_REPORT_r5.md": "d20fd755423b1512b81d45ccc09b4393e537a10dae4a44c70d443b8560b95a9b",
+      "POWER_RUNNER_HARDENING_REPORT_r6.md": "6ed16932be07ff0b466ee734b4a355e88b5edd1079782bc3de314bd9d1e58952",
+      "PROTOCOL_DRAFT.md": "c03cf57da5f59507dcc930a57f39b89b84907971738fa3ecb355d311c1742659",
+      "README.md": "40fe0afb2e956fc2a7ab9695c1987bfed9ee6e6a519ba66ca9f1c633388ed438",
+      "REVISION_REPORT_r2.md": "d16617a60733326a884af7a6f6e7f97216fb22c435337c23421972677577d15b",
+      "analysis_R/fit_glmm.R": "cf212610f464fcd0009d36ad765d634847bac81d3a80ddcf4e38e1e5bac362a9",
+      "analysis_R/power_full_run.R": "cdfeb50b1f0f137e4055bd810d530afcbd686231f10e4c98facab874360bc9fc",
+      "analysis_R/power_full_run_r5.R": "283dc760aef335ebdff5270d3c22bce790ef5526897fcbdc11f6f5790dd72430",
+      "analysis_R/power_full_run_r6.R": "0020c7ffcb433cb1b10d06bdd9f59462ad8d45232a7739536b7fab182e37710d",
+      "analysis_R/power_simulation.R": "3701166f77123b2c407c56ac1501e179a43fbf54c8e038cf801acb628b5522cb",
+      "config/analysis.json": "fc5e3966f57a7a578a1d232e613792fae4b6a779ee56bc09540192fb1734fadc",
+      "config/manipulation_check.json": "f86892fa26c767b397c7666df504d36b067638b5b90a11fbfab3f6310caab130",
+      "config/power_simulation.json": "dd2ff489cc5f4dd1575773294ad8764c446033932265cb18f53cefd1f6370794",
+      "config/task.json": "fabbe9fb4b72ae35e01160c4730a5923b2d145103e940e290a3b22124c03a3ef",
+      "materials/active_control_script_v0.md": "83fec42fd2ac69107a9200e014b569ea2bac8cac849cd8cbac7d3e589b50d40d",
+      "materials/decentering_script_v0.md": "05acc7de47bb6ed6a043ebec4aa42f974b03dca4bad3110e7383b11b6fb94896",
+      "materials/stimulus_list_v0.csv": "63043eb91e49ea678e7d00eb7e95d3db5c73e7d7327f77b940efc68363c6dc0c",
+      "outputs/analysis_summary.csv": "6dcc1089f77b815acd0b595b6109123140869e259fb8edf6440b9e3ad3e87be6",
+      "outputs/manipulation_check_summary.csv": "d17f5e094518dd138887a0eefca54420be3a27e2fb1e66f71d554a2cbd5ac24b",
+      "outputs/model_specification.json": "0f2877d14e6a19aa923cebecf41b913875da3d266ce24088f0ba59b3987033ba",
+      "outputs/r_validation/fit_criterion_only.json": "a7b94a72ea3ed1004c5df1b04ee0000fe3c19289a2ce8d98db74ea289420a76f",
+      "outputs/r_validation/fit_null.json": "2138ea112fb978fb76b46139356c782659265fd039c8d5cd45564288d9cc37aa",
+      "outputs/r_validation/fit_sensitivity_only.json": "f438e204260543dab800e8317ae2971f3886d7ae91b19b44531c9f1b8ae33e6a",
+      "outputs/r_validation/power_demo_grid.csv": "9e878cf0262d8157b9438b05e92342945430f59ce473bf9117f3244389c5d342",
+      "outputs/r_validation/power_demo_meta.json": "58ffb780b584a996ca484babc50fab9a8f44a95151c0fbbce7f1ffee7290839f",
+      "outputs/r_validation/power_full/power_full_cells.csv": "c8216b0630c067930faf126456edcffddde0ad32070876e686730ea5f1bd6050",
+      "outputs/r_validation/power_full/power_full_environment.txt": "5a4c0520485158e3aed640cd2866b20ebe486c3333a8f8780d55bd274b8ac0bf",
+      "outputs/r_validation/power_full/power_full_failures.csv": "6254cdf66f66b8bdb795e6b181104137a25f368c9317137700d920baa2a15622",
+      "outputs/r_validation/power_full/power_full_hashes.txt": "3cfc576aeecd3514307cbac7ec60a72b490870f7777d820044165811af38d9af",
+      "outputs/r_validation/power_full/power_full_reproducibility_check.txt": "2df3d28ed6ce0890bb35f3ff6669de90035d40abc9b7919e221df1257aabef20",
+      "outputs/r_validation/power_full/power_full_summary.json": "ece9116a1dde98199cd2e6a956c3e10220a0b1e6adb6930e08bee72205e0b44a",
+      "outputs/r_validation/power_full/run.log": "f5ee6285b6d9a7a2a6a6b7d55ce9cef8ab59f42ea4c95933b1cd8e46a868f683",
+      "outputs/r_validation/power_full/units/unit_01.csv": "0b0db9686f6492c7f97d2ba2ea122e564d011dcc5b5b6f1f47a7f129ebbcf52c",
+      "outputs/r_validation/power_full/units/unit_02.csv": "b65366bcc819a2571e647401f817a89b27b39e73b061584d3964e2de1f8eea8f",
+      "outputs/r_validation/power_full/units/unit_03.csv": "435aa587611bec97d23986c3e712bfd71bf2a3dd9aafd84053832b75d891d0ac",
+      "outputs/r_validation/power_full/units/unit_04.csv": "4e104632364ccb7aa8f4f44ffc7624e348deceaba363929e5874d949b80fb101",
+      "outputs/r_validation/power_full/units/unit_05.csv": "49ed668412d3c748a4f5f3dab8d8f4b69b048bad427ae8326171949bda38d18a",
+      "outputs/r_validation/power_full/units/unit_06.csv": "c7f4ad843a4551235e0f3afb9e72739fdc952a1b74d1b9026a3fac22dbfc4dc9",
+      "outputs/r_validation/power_full/units/unit_07.csv": "c3d6da861787b31af00ec7406d9f0605f2e73aff63fd5918258e179cee055c3e",
+      "outputs/r_validation/power_full/units/unit_08.csv": "d588677c57f980e696351ab669fff781c18d8f0abddb875395341223e91b79c9",
+      "outputs/r_validation/power_full/units/unit_09.csv": "0dc74a7b0cfca3bf17a7a4955c4ee0c4c71464215dc5426d677ffbd38b52f6ff",
+      "outputs/r_validation/power_full/units/unit_10.csv": "e888227b55aba0f54900e9347822ae4cef57d1b596b774238f26a7329d7b9c24",
+      "outputs/r_validation/power_full/units/unit_11.csv": "b88206bc6c27bebb8ef51e08fa3dc76439f3d04c0a61d877423eef35b6d284b3",
+      "outputs/r_validation/power_full/units/unit_12.csv": "e7111dce661a028ad824fd9d26f82ee01971f9ef3682380b246705e5f56a93d3",
+      "outputs/r_validation/power_full/units/unit_13.csv": "64309585d5406bfaa13943a8598009c08d6bfc8b014e495813d37ce609568e00",
+      "outputs/r_validation/power_full/units/unit_14.csv": "bf83249682986bf81875649feaec6baa44a96c63502ef56044809c139358e99e",
+      "outputs/r_validation/power_full/units/unit_15.csv": "32dd030949e62040bb7e78e31754f3dbc7c38113da0479345707875639e4bcce",
+      "outputs/r_validation/power_full/units/unit_16.csv": "68593b2a3ffabd3c1d63eed6bba89ed42b0dc3be0aa082d20b5dfb56f9c81370",
+      "outputs/r_validation/power_full/units/unit_17.csv": "4bd99e4fb12707d137b9c5fd427330c18de03bcb0d0f58010a4dd56f8fd62d98",
+      "outputs/r_validation/power_full/units/unit_18.csv": "88be5be963c58ba008982d55e10400c48e27aee379bb2df9a5f5ee425735825b",
+      "outputs/r_validation/power_full/units/unit_19.csv": "fc0d4cc95bfce92e5fe081fd67ff7df4a90e9d981793bbba28125582cfa1ee40",
+      "outputs/r_validation/power_full/units/unit_20.csv": "1dcf1ed91549ad1d9e78743e38b6dafe0121cac4ef0b675f591a0b0df67d77f9",
+      "outputs/r_validation/power_full/units/unit_21.csv": "290992c24c71a107b9fb98580e1db557a0bc392425824cc4399d4389254c2bbc",
+      "outputs/r_validation/power_full/units/unit_22.csv": "6835c4459274de560b9fdfcc9e06b8f556168f6da9d103c616667ff58b8e341d",
+      "outputs/r_validation/power_full/units/unit_23.csv": "59800d0699242599c03e727a5ff8d69a1b80bd000d2a52a091d7744a30949c7d",
+      "outputs/r_validation/power_full/units/unit_24.csv": "509c4f4003d7063746a8d091bbdabf3f5a5e2cd07a34122349ae9bf32a55da70",
+      "outputs/r_validation/power_full/units/unit_25.csv": "3576aaf904526c62d48ad6c6e3d094c8c0dae0e286c8a26b494e2629aa63240d",
+      "outputs/r_validation/power_full/units/unit_26.csv": "a2c541ad1200ab4afba28187b0622b7cf1d41bf27e316fff11c8b36a4fe91fd2",
+      "outputs/r_validation/power_full/units/unit_27.csv": "b8b8fc48eb3332cc30e23d9e1472c3c55e06d93b88ed9abd9319b68e66bd7609",
+      "outputs/r_validation/power_full/units/unit_28.csv": "ba8eb57b3600c31eac7eb46d9644919e7d41122e853487177cf0b3c8dc76dee0",
+      "outputs/r_validation/power_full/units/unit_29.csv": "3c9a0ce84baddf8af1fcf3cb42df4731fb3e64166761ddceb5584ee60c081391",
+      "outputs/r_validation/power_full/units/unit_30.csv": "5393183db61e9733961ffc486b261c0eb071caf9b36d2a3732b9aa8d0d702b34",
+      "outputs/r_validation/power_full/units/unit_31.csv": "b5a7541c2102af5b54c7c229fa63de2d710ed4343381c338505a72c84b7bd63e",
+      "outputs/r_validation/power_full/units/unit_32.csv": "6662f8cead405b1b1eda5a8a72d333a18d700e128ea7008e267122b24b85e1be",
+      "outputs/r_validation/power_full/units/unit_33.csv": "2ea0875d6073905bdfe9c635113f632ba621dc6d2882d7dae3784706fe0aa058",
+      "outputs/r_validation/power_full/units/unit_34.csv": "0a2f4765b66ad995e1edb8d6f5e5853235f4aab3c19e337475c31a6c5fefe2cb",
+      "outputs/r_validation/power_full/units/unit_35.csv": "68a3847792c088c7805fb2e45f4ff2d097ee53310cdc4877b5dbfa86b3628fab",
+      "outputs/r_validation/power_full/units/unit_36.csv": "8f788194a18faff7730f0a24800c49e3e1deb6b9d2fa46fb269dbf73fc3de1c3",
+      "outputs/r_validation/power_full/units/unit_37.csv": "55e0a3ce619d032b990685bb27c37cf649b7ec082922b8013df97ebbd8112dfb",
+      "outputs/r_validation/power_full/units/unit_38.csv": "82470762f44f1ff071b20293bddafb43ea1d3c586431357e618e33f6e1f8027f",
+      "outputs/r_validation/power_full/units/unit_39.csv": "42425ce3b914df9970116c93629f1514a5154931824177ea222c04dfdc305176",
+      "outputs/r_validation/power_full/units/unit_40.csv": "5e790562b7fb0fb017a915558da071dd44df3882e02f936d1c96d3832e2f288f",
+      "outputs/r_validation/power_full/units/unit_41.csv": "ad47919aa2818ea933035e6976ccd0306c03235170105734747c4cfc9aeee54b",
+      "outputs/r_validation/power_full/units/unit_42.csv": "910a0c57459ff92bba75c94d40bc1391f18ca5c56b4af2a23150335a2b26e85c",
+      "outputs/r_validation/power_full/units/unit_43.csv": "ab072c8e00883260ffe47a0e1ca1256bf7178f52c92c26994641c7d845c01453",
+      "outputs/r_validation/power_full/units/unit_44.csv": "9ef78c47bc439057be0b74e9a4940388f9e12a04bdb6fd9aec9784d1cd2b620d",
+      "outputs/r_validation/power_full/units/unit_45.csv": "a0f494688e54fd3293e0e5aab39628e98d24055959c19695996e72b29649678a",
+      "outputs/r_validation/power_full/units/unit_46.csv": "84b0b87b378b84bc505ed04553fe03543a84820dcdebdfefa8595410a1ef3109",
+      "outputs/r_validation/power_full/units/unit_47.csv": "07a2d3d1d743b39ed93d44fe1cda6a505692987a40837edef536858ae5e27297",
+      "outputs/r_validation/power_full/units/unit_48.csv": "7bf56872b86ccbf20fbd83acf7ff8a3d68b9624c5ce1bb4033c2205fe3508f6c",
+      "outputs/r_validation/power_full/units/unit_49.csv": "eea3149cab8073abfcb3674e70302de3e3ca06afb5a71a5d7d867b6b25d778cc",
+      "outputs/r_validation/power_full/units/unit_50.csv": "54fb368ac2b877606665c2ce11c931705e99a4e288a529f62df8b75b8366a8b0",
+      "outputs/r_validation/power_full/units/unit_51.csv": "a0d158e4f368474b893354142a08ec0a8fcde498d50acb395b1955c1c17ed7d0",
+      "outputs/r_validation/power_full/units/unit_52.csv": "e14d9d6b7e7819f386e06998a110dce7dc7863256b51f0b57dd501a4dd43a0bf",
+      "outputs/r_validation/power_full/units/unit_53.csv": "29da27fbc7a8eb23cc58f564c20e58309ba6417e29684404796f4cc646203be7",
+      "outputs/r_validation/power_full/units/unit_54.csv": "ea62621519c68d807f5f66c7322cbd85cf63229931afcefc6aaca2601e840552",
+      "outputs/r_validation/power_full/units/unit_55.csv": "e89662c112ada37dd4c77fbec84e52e936e0d7ddc378ae177608c4fab26ab0ec",
+      "outputs/r_validation/power_full/units/unit_56.csv": "6b3e9dc60a440031e41b3c2b7ab9883fa859644fdc0dba16d38a8ecf83f9274a",
+      "outputs/r_validation/power_full/units/unit_57.csv": "853f8e92e967dc51dd73af6d4a0ccdeba606470f9c80a470e8251286f26953bc",
+      "outputs/r_validation/power_full/units/unit_58.csv": "a4626cb532a4bcb9ab1ef8ade1575f448ce9704820c2474d5c61a329b9eb8006",
+      "outputs/r_validation/power_full/units/unit_59.csv": "68b16ebde42347ea5f758a352e5ecc786755d37e7def992e9e48fdc0494c6907",
+      "outputs/r_validation/power_full/units/unit_60.csv": "a916981da7ea15e9d8451d8859557629b050eaa602eb5f33efa3fbe076589510",
+      "outputs/r_validation/power_full/units/unit_61.csv": "148aa25785d54e68c9eb1c0676ca3e895e596aac3eff9cfa7ae384492672af2f",
+      "outputs/r_validation/power_full/units/unit_62.csv": "58c9ff79d2d851eb89d363e8e2b7cac73e9301254d3585702813765822e104d6",
+      "outputs/r_validation/power_full/units/unit_63.csv": "a353e32356c9be3d4797593efa4ffe110205c77bd2e5fb39958dfae89ff1c4cd",
+      "outputs/r_validation/power_full/units/unit_64.csv": "1cb4f29bcfed7da4b52b302f11b7adcfe309eba677cde8c87c989ae45bde5b77",
+      "outputs/r_validation/power_full/units/unit_65.csv": "969e76258d8a75fe482b9eab02b865186d4eab384278f9616b2b650cd626eae2",
+      "outputs/r_validation/power_full/units/unit_66.csv": "ddeebaa815ef7197c9194695ed28ab575a91e06a3312f989e8c1cee8e607a7bb",
+      "outputs/r_validation/power_full/units/unit_67.csv": "3fa7749a3702a17bd862c71b4fb948493a7e89d2529f9597a5e0a6197880ff43",
+      "outputs/r_validation/power_full/units/unit_68.csv": "f14060399e2137359103a3d5f8b7797c0441398d662964f79104fa3cca55d1b1",
+      "outputs/r_validation/power_full/units/unit_69.csv": "97dfdda59ac815db6005f3c35a289064552d90960c49a04d9346aa92ffae6568",
+      "outputs/r_validation/power_full/units/unit_70.csv": "1bd29255c93acb5a9ea4a81d630fdc25d882a6d470bacb8016e53ed09325b58e",
+      "outputs/r_validation/power_full/units/unit_71.csv": "14f9779c3f651f8a039af9852eaef9ab05b9cab94cbfcef461b2bac6adda73ec",
+      "outputs/r_validation/power_full/units/unit_72.csv": "b1d16cf9be352f309e2f967e4c040709aa8db15d811f3e260e9878d3707ff834",
+      "outputs/r_validation/power_r5_smoke/attempt_diagnostics.csv": "5d6c94ef579126f5ce3f9e8eef33f1772144670d449507d6c2560e541eac0f85",
+      "outputs/r_validation/power_r5_smoke/cell_summary.csv": "231f888cc0f64c97a5bd17a258aa1c086ac437ce33c89b50c4587b0ab9bed167",
+      "outputs/r_validation/power_r5_smoke/environment.txt": "65a9512e292abae221d617c00ca585e38f0a191066699a5f5b46ee9185e694aa",
+      "outputs/r_validation/power_r5_smoke/hashes.txt": "688a879f6211f5bf27eb6dcad8fcd3de04fef2ad1623db6123a1f22dc2afcc4c",
+      "outputs/r_validation/power_r5_smoke/reproducibility_check.txt": "fd9d73ac48c753b3eba7f8ff7f49670c501f0ad95d9aad86257a101592cee880",
+      "outputs/r_validation/power_r5_smoke/runtime_projection.csv": "57047064643fc23c8225af36d4deebbe74c6d001aad7a1d6bd9ef2c9c01df29a",
+      "outputs/r_validation/power_r5_smoke/unit_manifest.csv": "1001b79f588bcba5b5480c6f7a8399264fa377dc682bfa056f637649fd432c2e",
+      "outputs/r_validation/power_r5_smoke/units/unit_019.csv": "83bb0024d459a183b5650486b25895a8b4ccc309922050fa62b12732a759deee",
+      "outputs/r_validation/power_r5_smoke/units/unit_019_attempts.csv": "a3512d6f16f92080fc9257ee40f67952741db3e66ea425e22e95e4c92ee4f632",
+      "outputs/r_validation/power_r5_smoke/units/unit_019_meta.json": "01a38eaf14b220ca795e42d4d5591a57046b47140a5c28c843e7d51c407e3c18",
+      "outputs/r_validation/power_r5_smoke/units/unit_030.csv": "02c2a2249577eba8da78bc14566d11aa1adfbfbdb1431b21880a20ca381e27f6",
+      "outputs/r_validation/power_r5_smoke/units/unit_030_attempts.csv": "518f5a5a65ffca5511e0d518941068911b0b6a976c2d1837c84b6739a9e723cc",
+      "outputs/r_validation/power_r5_smoke/units/unit_030_meta.json": "b62157021f721e413a9e65f74c5059604cf3a9353ce45502875ca2c03049c2dd",
+      "outputs/r_validation/power_r5_smoke/units/unit_067.csv": "7783b16359e1c361c278cee80f380dcefb8d856ef54f594bf1d32f6ec5dea536",
+      "outputs/r_validation/power_r5_smoke/units/unit_067_attempts.csv": "94b5e69b521e5878846143a44b96ec95412b141f817a2a902ee7ed3d63fc45a6",
+      "outputs/r_validation/power_r5_smoke/units/unit_067_meta.json": "87e07480e75bc7db62a51e511152a37023ea885c086df29f8b37584658b79b63",
+      "outputs/r_validation/power_r5_smoke/units/unit_078.csv": "84424647aa9c47dfb8858fd967cb8ca0cb2117a770e135b52baa2537c2bf2478",
+      "outputs/r_validation/power_r5_smoke/units/unit_078_attempts.csv": "a9f65f4a45ff345abe6d3dd45bd3937af732968634bd28d8541855c305be4f83",
+      "outputs/r_validation/power_r5_smoke/units/unit_078_meta.json": "fb59b3407f4c5dbdd3cb387e3a7f271eb948b6aadd2afbb1197b1a52fac0e38c",
+      "outputs/r_validation/power_r5_smoke/units/unit_115.csv": "57e36dcb0f58b353014331f0df490439e6fdb6cb6d87959c0b02a6b1129a60b9",
+      "outputs/r_validation/power_r5_smoke/units/unit_115_attempts.csv": "bf03e2b0dae2fd7affd265072f6954badbc6a74978c725597afa3f0267ea9e23",
+      "outputs/r_validation/power_r5_smoke/units/unit_115_meta.json": "d6f4ab8337b26c56e58ade98f9dd7da24157072246924484c10a5d64c1cde38d",
+      "outputs/r_validation/power_r5_smoke/units/unit_126.csv": "02ad75861fcd93374adbb7f7fd1f794ffa47040fa73c2df42bf61a2632464d2c",
+      "outputs/r_validation/power_r5_smoke/units/unit_126_attempts.csv": "cbb3ead7e7906dcaf95068078f48ffdb2dc4c5eab4f967fb6ad7a5b97cdfe54f",
+      "outputs/r_validation/power_r5_smoke/units/unit_126_meta.json": "c90226c7a2085027f8b2f20ef7321ccd75f523c5fb52323a94acabd9acd24390",
+      "outputs/r_validation/power_r6_smoke/attempt_diagnostics.csv": "4b7435564a26978f5368e48d5709664f13f9345d397234a037dfa5b723d73e61",
+      "outputs/r_validation/power_r6_smoke/attempt_diagnostics_full.jsonl": "990f259ca853206b31bdbfe37670c128d243fef1a59031e53a81ffb96a920b1f",
+      "outputs/r_validation/power_r6_smoke/cell_summary_partial.csv": "74928fa3d47a1e144d60d26a6e7dd05f9d5bbef83ff8e66e5ea7dfbb424d977d",
+      "outputs/r_validation/power_r6_smoke/environment.txt": "a4e33a41e08ec8b95254e42cf596f1a0b57db382c5f9b73f9783efed8f0d7aa4",
+      "outputs/r_validation/power_r6_smoke/hashes.txt": "20c694472ea2426d49aa00f93da7016eaa74e450684ef5872d3e12adc3dc549e",
+      "outputs/r_validation/power_r6_smoke/integrity_test_results.csv": "0e84a617bdd152cab37de9cd8e4894760f4a312a958b502052837fe32916178b",
+      "outputs/r_validation/power_r6_smoke/reproducibility_check.txt": "80178540aaa03ab2dc49e09343497634d6ad848a60d88fecbe83abab740e3036",
+      "outputs/r_validation/power_r6_smoke/run_manifest.json": "653278d2ee9adaaac105ddb3305fa9c1e87f9c9b6a489fe79e8f5f5a281c73cd",
+      "outputs/r_validation/power_r6_smoke/unit_manifest.csv": "e12134da718519623f81ec9050fd3621bec60c4804fdff1a74d9c955ea5e09bc",
+      "outputs/r_validation/power_r6_smoke/units/unit_019.csv": "83bb0024d459a183b5650486b25895a8b4ccc309922050fa62b12732a759deee",
+      "outputs/r_validation/power_r6_smoke/units/unit_019_attempts.csv": "5a030ca796e743488368c4210d3dcfd452a10ae6f17699a2bccbc9e0fe412d89",
+      "outputs/r_validation/power_r6_smoke/units/unit_019_attempts_full.jsonl": "0fe2685b40d4bb76b576b20b1a68920aeea18e238cd9e8e8bc7696c7aacab91b",
+      "outputs/r_validation/power_r6_smoke/units/unit_019_meta.json": "083739d1bb0ffb7475cbbce829d242bdbd2728f72d696acf0da6ff0338c5f9a9",
+      "outputs/r_validation/power_r6_smoke/units/unit_030.csv": "02c2a2249577eba8da78bc14566d11aa1adfbfbdb1431b21880a20ca381e27f6",
+      "outputs/r_validation/power_r6_smoke/units/unit_030_attempts.csv": "07917707ceea43e3a3bef189a67574b2ef3ead0330e3bc56f26e4aec1e577826",
+      "outputs/r_validation/power_r6_smoke/units/unit_030_attempts_full.jsonl": "0650d319241361465838bfd76d84b6642efa1908fdb3b3244e8d06965fb092d5",
+      "outputs/r_validation/power_r6_smoke/units/unit_030_meta.json": "ac9cf67f23e5c64598a4d68841e5fc1d4d06abb1362362b7fc51d06ab1ff852c",
+      "outputs/r_validation/power_r6_smoke/units/unit_067.csv": "7783b16359e1c361c278cee80f380dcefb8d856ef54f594bf1d32f6ec5dea536",
+      "outputs/r_validation/power_r6_smoke/units/unit_067_attempts.csv": "e2788341d09b2e2ada9e9e7ec4401493fd232209326bfc11880cc790c820ae31",
+      "outputs/r_validation/power_r6_smoke/units/unit_067_attempts_full.jsonl": "b753ab67db43e623b09760ba527a5110eaad6e4e9aeb8e7e1a7df94e2807d234",
+      "outputs/r_validation/power_r6_smoke/units/unit_067_meta.json": "7e6e044137d48f2780a119f2d707b418c7de6edd31ae3b0b694cfe7d2238e0f3",
+      "outputs/r_validation/power_r6_smoke/units/unit_078.csv": "84424647aa9c47dfb8858fd967cb8ca0cb2117a770e135b52baa2537c2bf2478",
+      "outputs/r_validation/power_r6_smoke/units/unit_078_attempts.csv": "e74bed5dd62e231c8aac4b790846aa60fb015a8b6aa667476cf018ce147c8f9c",
+      "outputs/r_validation/power_r6_smoke/units/unit_078_attempts_full.jsonl": "64f48e9e18ce45f31b56a53ba88d6b33d346e746287fd930e6aa228754d23be3",
+      "outputs/r_validation/power_r6_smoke/units/unit_078_meta.json": "2baebebea0e8edd65af2c96ffabc2f4739e4a8548d93e966e50e0b3e5ab2d0c3",
+      "outputs/r_validation/power_r6_smoke/units/unit_115.csv": "57e36dcb0f58b353014331f0df490439e6fdb6cb6d87959c0b02a6b1129a60b9",
+      "outputs/r_validation/power_r6_smoke/units/unit_115_attempts.csv": "8d16cc02802978f5dda9fd4f559856eae04c9f445614d2b1af64f8945ad8f6b3",
+      "outputs/r_validation/power_r6_smoke/units/unit_115_attempts_full.jsonl": "45f36272dd883c8f0adeab46ada16f63a7ae28b50eecd59cdc602824ea77ace3",
+      "outputs/r_validation/power_r6_smoke/units/unit_115_meta.json": "08c306000d66ad01640c5ce44cbc0a0e4cc10644d1bed896fa76a8691b970dae",
+      "outputs/r_validation/power_r6_smoke/units/unit_126.csv": "02ad75861fcd93374adbb7f7fd1f794ffa47040fa73c2df42bf61a2632464d2c",
+      "outputs/r_validation/power_r6_smoke/units/unit_126_attempts.csv": "49a7818970b27540935f73eb0d9c6c0ce97cc8a44c6c1e2acbc2241fe818b7da",
+      "outputs/r_validation/power_r6_smoke/units/unit_126_attempts_full.jsonl": "232b4c6d13d4c0f92faa46c500ebe6d65d1ae09af709d895340798a5622aadcd",
+      "outputs/r_validation/power_r6_smoke/units/unit_126_meta.json": "375fa84bc30299f84359374422c4f2496653e29f8dc5c224f973de958282eba1",
+      "outputs/r_validation/power_smoke/power_full_cells.csv": "4c8636f1962edc15c022609e20c90f522ad4e3be1b46aeac814fbff5ae7d72a8",
+      "outputs/r_validation/power_smoke/power_full_failures.csv": "3bc930e26b892bf44549e3d5d73072a33632d8813a69210ca44b02caf3c8e2f1",
+      "outputs/r_validation/power_smoke/power_full_summary.json": "764f539632f64025a2eac78bc874779a8b5edb5573acffe277e8b4914f44a0cf",
+      "outputs/r_validation/power_smoke/units/unit_01.csv": "746c7ecfe2ffff86563ac10df7fb1b58e34097c352d62ccf24a64cf6a55160ba",
+      "outputs/r_validation/power_smoke/units/unit_25.csv": "d4751722c96886468ac65a8c11fa8d87c9c96c246ab5021b592eebbf61d03156",
+      "outputs/r_validation/power_smoke/units/unit_49.csv": "c52235abb3a2fd1691ae982d57133a8b95749cce97392a2d899578793b060f0e",
+      "outputs/r_validation/power_smoke/units/unit_61.csv": "0df95c8114009aed62a234968a40320e8c8d53bed2e61e9c39e42290233696a7",
+      "outputs/scenario_contrasts.csv": "f41b6b41d547b8416ed3a9dd52fad94b2ac41aa9d2a0d1cc41555f043ace1c38",
+      "outputs/scenarios/confounded_demand_manipulation_check.csv": "e94b3c1a288d325b8258fcf3efa1ad91e55becd792dc08f46eeb94dddf311143",
+      "outputs/scenarios/confounded_demand_trials.csv": "bd628182e6c28b09a1dbf79be4ce490ccd1e5cffed10f76cd120aca4af94f8cc",
+      "outputs/scenarios/criterion_only_manipulation_check.csv": "900fd0ce1b9dcf1a56e61a052d7e25c27ff97ce44730e1815aab31101cf43422",
+      "outputs/scenarios/criterion_only_trials.csv": "eb9e8aa6f8033b18f0226b0e2c8dee8ffdb32232d8e1f5c32fea012c6f74a1ca",
+      "outputs/scenarios/null_manipulation_check.csv": "959e14dbacb17d1ce3034fe922c6db58f92472f89d82e8bf7f30d4ea003e4f4a",
+      "outputs/scenarios/null_trials.csv": "200aaeab6e62d5b47fdb3964c2dc1992e3c39ad698299ee71b37be3c21cb2f76",
+      "outputs/scenarios/sensitivity_only_manipulation_check.csv": "2fe4c137283485988be21c3cc47035e7b39807068fe390d2ac7d29cd3a6271f3",
+      "outputs/scenarios/sensitivity_only_trials.csv": "b2d7f18180bf27b2ae468933e200c7d53069e92f298ad3af4b341dcee7424f39",
+      "outputs/scenarios/small_positive_manipulation_check.csv": "1556c2ba73b44549be62bac4a017911d74edf05a52602501b547ec97e9e394c8",
+      "outputs/scenarios/small_positive_trials.csv": "639a56a532f45510b58f778f2875fc349955106cc4534863aa2d266170cee97a",
+      "outputs/verdicts.json": "34f1429ababd833026c559923748167ad898315bc1f5c36ca35b77d6e1680957",
+      "run_all.py": "94e6cf88fa157737fca5033ca94862adbd0b1b4176438a3c9b06e2d826b8678d",
+      "src/__init__.py": "fde43d8ed63030eabbc5640e5b4b44c3a654b36f21d7171e20064e360f276d5e",
+      "src/analyze.py": "afb554240e794415ad12af57c102bf8ea554c3bcf1968bf6cd269d705b60515e",
+      "src/config.py": "b3a97dfc3809284dc5710218f63ed462ad8666fcf1c5e32c07e07f7237a7da8e",
+      "src/generate.py": "8746dad3f1930422067f699b4c9e1b86ed76ed796ddfdec20fde89fae75e33fb",
+      "src/manipulation_check.py": "981f09577cfb22a0fbbe87642662e7c648f9ced630fdf78470d9de9055f21de9",
+      "src/model_spec.py": "a170c99014f8e890143a4d6e8b1fd2e7aec772d67dcdb68fb9674f0d219b48b9",
+      "src/sdt.py": "5c2b93117f0ba01bed2b2d2d2d5889be3c3da005ce1658194dcf2b2e5e0852a4",
+      "src/task.py": "2991a79544f6214ef15f11f34ebd08969841fbd61ceb7abbe372622de9cd4636",
+      "tests/run_tests.py": "51c82781ef7a5626699954b5d85a400c14f75af6b0b622906658f2d94aa28385"
+    },
+    "python": {
+      "same_verdicts": true,
+      "skipped_functions": [
+        "t_hash_enforcement",
+        "t_incomplete_detection",
+        "t_deterministic_rerun",
+        "t_r6_accepttest",
+        "t_r6_env",
+        "t_r6_checksum",
+        "t_r6_schema",
+        "t_r6_simindex",
+        "t_r6_unitid",
+        "t_r6_attempts_missing",
+        "t_r6_strict_vs_partial",
+        "t_r6_deterministic"
+      ],
+      "tested": [
+        [
+          "01_between_participant_assignment",
+          true
+        ],
+        [
+          "02_no_within_participant_condition_variation",
+          true
+        ],
+        [
+          "03_no_condition_random_slope",
+          true
+        ],
+        [
+          "04_balanced_encoding_source",
+          true
+        ],
+        [
+          "05_counterbalance_deterministic_and_inverse",
+          true
+        ],
+        [
+          "06_clean_selective_pass",
+          true
+        ],
+        [
+          "07_failed_no_decentering_effect",
+          true
+        ],
+        [
+          "08_confounded_demand_failure",
+          true
+        ],
+        [
+          "09_criterion_only_supports",
+          true
+        ],
+        [
+          "10_sensitivity_only_unsupported",
+          true
+        ],
+        [
+          "11_mixed_interpretation",
+          true
+        ],
+        [
+          "12_confidence_rt_exploratory",
+          true
+        ],
+        [
+          "13_no_hmeta_or_out_of_scope_impl",
+          true
+        ],
+        [
+          "14_synthetic_data_only",
+          true
+        ],
+        [
+          "15_extreme_rate_bounds",
+          true
+        ],
+        [
+          "16_dprime_positive_when_hits_gt_fa",
+          true
+        ],
+        [
+          "17_criterion_zero_when_symmetric",
+          true
+        ],
+        [
+          "18_null_kill_verdict",
+          true
+        ],
+        [
+          "19_small_positive_supports",
+          true
+        ],
+        [
+          "20_item_appears_both_source_classes",
+          true
+        ],
+        [
+          "21_ab_lists_balanced_within_condition",
+          true
+        ],
+        [
+          "22_item_frequency_identical_across_conditions",
+          true
+        ],
+        [
+          "23_block_specific_seed_provenance",
+          true
+        ],
+        [
+          "24_participant_id_alignment",
+          true
+        ],
+        [
+          "25_item_random_effect_locked_with_hierarchy",
+          true
+        ],
+        [
+          "26_scenario_generation_reproducible",
+          true
+        ],
+        [
+          "27_config_analysis_matches_lock_and_spec",
+          true
+        ],
+        [
+          "28_config_task_and_mc_match_lock",
+          true
+        ],
+        [
+          "29_r_implementation_and_materials_versioned",
+          true
+        ],
+        [
+          "30_manifest_144_units_config_driven",
+          true
+        ],
+        [
+          "33_convergence_diagnostics_captured",
+          true
+        ],
+        [
+          "34_fallback_reason_captured",
+          true
+        ],
+        [
+          "36_r6_manifest_hardened",
+          true
+        ]
+      ]
+    },
+    "removed": []
+  }
+}
